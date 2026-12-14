@@ -1,4 +1,4 @@
-# FACTORY.md
+# The Factory
 
 ## Seats
 - **Planner** — owns the plan and the sequence, dispatches self-contained pieces with named acceptance evidence, records decisions and blockers, never writes production code. Mandate: `mandates/planner.md`.

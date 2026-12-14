@@ -2,6 +2,8 @@
 
 A team of coding agents planned, built, checked, and shipped this application with no human steering during the run. One dispatch went in. A finished four-stage system came out.
 
+**Result:** all four stages claim their stage on the shipped harness checks, verified in isolated containers. Run time 1 hour 41 minutes, 24 commits, zero human messages after dispatch.
+
 ## The factory
 
 Three seats, three mandates, no seat grading its own work:

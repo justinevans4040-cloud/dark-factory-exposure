@@ -1,5 +1,5 @@
 Harness: Cursor
-Model: default
+Model: Cursor default model (as configured in Band Desktop)
 Effort: high
 
 # Planner
