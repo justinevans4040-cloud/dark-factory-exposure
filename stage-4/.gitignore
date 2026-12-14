@@ -1,0 +1,4 @@
+data/
+data-smoke/
+*.pyc
+__pycache__/
