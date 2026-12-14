@@ -30,7 +30,7 @@ Exposure is a staged system for tracking software exposure over time. Each stage
 - **Stage 3** — scans, stale-before-floor handling, and import floors from earlier stages.
 - **Stage 4** — acceptances with expiry, advisory amendments and withdrawals, late-scan exposure rebuilds, and export.
 
-Later stages import earlier stages under explicit floors, so an upgrade never silently rewrites history.
+Later stages import earlier stages under explicit floors, so an upgrade never silently rewrites history. Stages 2–4 also serve an operations dashboard at `/` behind the ops token.
 
 ## Run it
 
